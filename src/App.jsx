@@ -101,7 +101,7 @@ export default function App() {
   }
 // bg-[linear-gradient(155deg,rgba(250,10,10,1)_0%,rgba(20,20,16,1)_90%)]
   return (
-    <div className="min-h-screen bg-[#7d0202] bg-[linear-gradient(155deg,rgba(125,2,2,1)_0%,rgba(20,20,16,1)_64%)] text-gray-600">
+    <div className="min-h-screen bg-[#7d0202] bg-[linear-gradient(155deg,rgba(125,2,2,1)_0%,rgba(20,20,16,1)_64%)] ">
       {/* Cabeçalho */}
       <header className="sticky top-0 z-40 border-b border-white/10 bg-zinc-950/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
@@ -109,12 +109,12 @@ export default function App() {
             onClick={openCatalog}
             className="flex shrink-0 items-center gap-2"
           >
-            <span className="rounded-xl bg-[#F8EFDD] p-2">
+            <span className="rounded-xl bg-red-700 p-2">
               <Clapperboard size={23} />
             </span>
 
-            <span className="text-xl font-bold tracking-tight">
-              Cine<span className="text-red">List</span>
+            <span className="text-xl font-bold tracking-tight ">
+              Cine<span className="text-red-500 font-bold">List</span>
             </span>
           </button>
 
@@ -158,18 +158,13 @@ export default function App() {
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
         {/* Apresentação */}
         <section className="mb-10">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border bg-red-800/30  px-3 py-1.5 text-sm text-black">
-            <Film size={15} />
-            Seu próximo filme favorito
-          </div>
-
-          <h1 className="max-w-2xl text-3xl font-bold tracking-tight sm:text-5xl">
+          <h1 className="max-w-2xl text-3xl font-bold text-zinc-200 tracking-tight sm:text-5xl">
             {showFavorites
               ? "Minha lista de favoritos"
               : "Explore o universo do cinema."}
           </h1>
 
-          <p className="mt-3 max-w-xl leading-relaxed text-zinc-400">
+          <p className="mt-3 max-w-xl leading-relaxed text-zinc-200">
             {showFavorites
               ? "Todos os filmes que você guardou para assistir depois."
               : "Descubra histórias, explore filmes e monte sua própria coleção."}
@@ -228,13 +223,13 @@ export default function App() {
         {/* Título da seção */}
         <section>
           <div className="mb-5 flex items-center justify-between gap-3">
-            <h2 className="text-xl font-semibold sm:text-2xl">
+            <h2 className="text-xl font-semibold text-zinc-200 sm:text-2xl">
               {showFavorites
                 ? "Filmes salvos"
                 : "Filmes para descobrir"}
             </h2>
 
-            <span className="text-sm text-zinc-500">
+            <span className="text-sm text-zinc-200">
               {filteredMovies.length}{" "}
               {filteredMovies.length === 1
                 ? "filme"

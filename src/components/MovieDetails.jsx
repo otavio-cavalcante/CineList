@@ -39,11 +39,11 @@ export default function MovieDetails({
 
                     <div className="space-y-5 p-6 md:p-8">
                         <div>
-                            <span className="text-sm font-medium text-violet-400">
+                            <span className="text-sm font-medium text-zinc-400">
                                 {movie.genre}
                             </span>
 
-                            <h2 className="mt-2 text-3xl font-bold">
+                            <h2 className="mt-2 text-3xl text-white font-bold">
                                 {movie.title}
                             </h2>
 
@@ -77,7 +77,7 @@ export default function MovieDetails({
                             onClick={() => onToggleFavorite(movie.id)}
                             className={`flex w-full items-center justify-center gap-2 rounded-lg px-4 py-3 font-medium transition ${isFavorite
                                     ? "bg-red-500/15 text-red-400 hover:bg-red-500/25"
-                                    : "bg-violet-600 text-white hover:bg-violet-500"
+                                    : "bg-red-500 text-white hover:bg-red-600"
                                 }`}
                         >
                             <Heart

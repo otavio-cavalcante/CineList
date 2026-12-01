@@ -53,7 +53,7 @@ export default function MovieCard({
 
                 <button
                     onClick={() => onSelect(movie)}
-                    className="w-full rounded-lg bg-red-600 px-4 py-2 text-sm font-medium transition hover:bg-red-500"
+                    className="w-full rounded-lg bg-red-500 px-4 py-2 text-sm font-medium transition text-white hover:bg-red-800"
                 >
                     Ver detalhes
                 </button>
